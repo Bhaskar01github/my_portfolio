@@ -1,0 +1,43 @@
+# Talks and posters, newest first.
+# Upload poster PDFs/images to  assets/posters/  and slides to  assets/slides/
+# then write the file name after "poster:" or "slides:". Leave '' if none.
+
+- kind: 'Talk'
+  title: 'Quantum batteries, resources and information-to-work conversion'
+  event: 'Applied Quantum Physics (AQP) Division Group Meeting'
+  place: 'Chalmers University of Technology'
+  date: 'Dec 2025'
+  slides: ''
+  poster: ''
+
+- kind: 'Poster'
+  title: 'Measurement-assisted work extraction from quantum batteries'
+  event: 'Symposium on Quantum Science and Artificial Intelligence'
+  place: 'Chalmers University of Technology'
+  date: 'Nov 2025'
+  slides: ''
+  poster: ''
+
+- kind: 'Poster'
+  title: 'Quantum batteries'
+  event: 'Winter School on Light–Matter Interactions in Micro- and Nanoscale Systems'
+  place: 'Chalmers University of Technology'
+  date: 'Nov 2025'
+  slides: ''
+  poster: ''
+
+- kind: 'Poster'
+  title: 'Quantum batteries'
+  event: 'Nano Area of Advance Community Building Activity'
+  place: 'Chalmers University of Technology'
+  date: 'Aug 2025'
+  slides: ''
+  poster: ''
+
+- kind: 'Talk'
+  title: 'Hot electron relaxation in metals'
+  event: 'Undergrad Vision: Young Physicists'' Symposium'
+  place: 'IISER Kolkata'
+  date: 'Aug 2024'
+  slides: ''
+  poster: ''

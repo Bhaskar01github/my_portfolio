@@ -1,0 +1,37 @@
+---
+layout: default
+title: Reading log
+---
+<div class="page narrow">
+  <h1 class="page-title">Reading log</h1>
+  <p class="lede">Outside physics, I read one book at a time and write a short summary each week: what the chapters say,
+    what stuck with me and what I disagree with. Newest first.
+    <a href="{{ '/reading/feed.xml' | relative_url }}">RSS feed</a>.</p>
+
+  {% if site.posts.size == 0 %}
+    <p class="empty">The first weekly summary is coming soon.</p>
+  {% else %}
+    {% assign current = site.posts.first %}
+    <div class="current-book">
+      <span class="kicker">Currently reading</span>
+      <strong>{{ current.book }}</strong>{% if current.author %} <span class="muted">by {{ current.author }}</span>{% endif %}
+    </div>
+
+    {% assign books = site.posts | group_by: "book" %}
+    {% for b in books %}
+      <section class="book-group">
+        <h2>{% if b.name == "" or b.name == nil %}Other notes{% else %}{{ b.name }}{% endif %}
+          <span class="count">{{ b.items.size }} {% if b.items.size == 1 %}summary{% else %}summaries{% endif %}</span></h2>
+        <div class="post-list">
+          {% for post in b.items %}
+          <a class="post-card" href="{{ post.url | relative_url }}">
+            <span class="kicker">{% if post.week %}Week {{ post.week }} · {% endif %}{{ post.date | date: "%-d %b %Y" }}{% if post.chapters %} · {{ post.chapters }}{% endif %}</span>
+            <span class="post-title">{{ post.title }}</span>
+            {% if post.takeaway %}<span class="post-take">{{ post.takeaway }}</span>{% endif %}
+          </a>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+  {% endif %}
+</div>

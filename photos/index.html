@@ -1,0 +1,58 @@
+---
+layout: default
+title: Photos
+---
+{% comment %}
+  Every image inside assets/photos/ appears here automatically.
+  Each sub-folder becomes an album, e.g. assets/photos/2025-sweden/
+  Album title = folder name (dashes become spaces). Caption = file name.
+{% endcomment %}
+
+{% assign photos = "" | split: "" %}
+{% assign album_names = "" %}
+{% assign has_misc = false %}
+{% for f in site.static_files %}
+  {% if f.path contains '/assets/photos/' %}
+    {% assign ext = f.extname | downcase %}
+    {% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' or ext == '.webp' or ext == '.gif' %}
+      {% assign photos = photos | push: f %}
+      {% assign parts = f.path | split: '/' %}
+      {% if parts.size > 4 %}
+        {% assign marker = "|" | append: parts[3] | append: "|" %}
+        {% unless album_names contains marker %}{% assign album_names = album_names | append: marker %}{% endunless %}
+      {% else %}
+        {% assign has_misc = true %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% assign albums = album_names | replace: "||", "|" | split: "|" | sort | reverse %}
+{% if has_misc %}{% assign albums = albums | push: "~misc" %}{% endif %}
+
+<div class="page">
+  <h1 class="page-title">Beyond physics</h1>
+  <p class="lede">Photo dumps from treks, travel and everyday life. Click any photo to enlarge.</p>
+
+  {% if photos.size == 0 %}
+    <p class="empty">Photos coming soon.</p>
+  {% endif %}
+
+  {% for a in albums %}
+    {% if a == "" %}{% continue %}{% endif %}
+    <section class="album">
+      <h2>{% if a == "~misc" %}More photos{% else %}{{ a | replace: '-', ' ' | replace: '_', ' ' }}{% endif %}</h2>
+      <div class="masonry" data-gallery>
+        {% assign sorted = photos | sort: "path" %}
+        {% for f in sorted %}
+          {% assign parts = f.path | split: '/' %}
+          {% if parts.size > 4 %}{% assign fa = parts[3] %}{% else %}{% assign fa = "~misc" %}{% endif %}
+          {% if fa == a %}
+          <a href="{{ f.path | relative_url }}" data-caption="{{ f.basename | replace: '-', ' ' | replace: '_', ' ' }}">
+            <img src="{{ f.path | relative_url }}" alt="{{ f.basename | replace: '-', ' ' }}" loading="lazy">
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+</div>

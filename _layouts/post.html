@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<div class="page narrow">
+  <a class="back" href="{{ '/reading/' | relative_url }}">← Reading log</a>
+  <header class="post-head">
+    <p class="kicker">{% if page.book %}{{ page.book }}{% if page.author %} · {{ page.author }}{% endif %}{% endif %}{% if page.week %} · Week {{ page.week }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">{{ page.date | date: "%-d %B %Y" }}{% if page.chapters %} · {{ page.chapters }}{% endif %} · {{ content | number_of_words | divided_by: 200 | plus: 1 | floor }} min read</p>
+    {% if page.takeaway %}<p class="takeaway">{{ page.takeaway }}</p>{% endif %}
+  </header>
+
+  <article class="prose">
+    {{ content }}
+  </article>
+
+  <nav class="post-nav">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>← Older</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="right" href="{{ page.next.url | relative_url }}"><span>Newer →</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</div>

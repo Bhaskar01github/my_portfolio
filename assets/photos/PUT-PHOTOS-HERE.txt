@@ -1,0 +1,1 @@
+Put photos here. Every sub-folder becomes an album, e.g. 2025-sweden/, 2024-jodhpur-trek/. Name photos with dashes, e.g. gothenburg-archipelago.jpg (the name becomes the caption). Keep each photo under ~1 MB.

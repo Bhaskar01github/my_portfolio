@@ -1,0 +1,23 @@
+# Newest first. Add a new item at the TOP, copying the format exactly.
+# Keep the text inside single quotes '...'.
+# Inside the quotes, write an apostrophe as two: Master''s
+# Links: <a href="https://...">text</a>
+
+- date: 'Dec 2026'
+  text: 'Applying for PhD positions in quantum thermodynamics, open quantum systems and quantum information.'
+- date: 'Nov 2026'
+  text: 'Started a weekly <a href="reading/">reading log</a> of books outside physics.'
+- date: 'Jul-present 2026'
+  text: 'Working with my co-authors at Chalmers towards journal publication of <a href="https://arxiv.org/abs/2607.12573">arXiv:2607.12573</a>.'
+- date: 'Jul 2026'
+  text: 'Preprint on activating thermally charged quantum batteries in finite time is on <a href="https://arxiv.org/abs/2607.12573">arXiv:2607.12573</a> (under review).'
+- date: 'Jun 2026'
+  text: 'Graduated with the BS-MS dual degree from IISER Kolkata.'
+- date: 'Jan 2026'
+  text: 'Teaching Assistant for Mechanics II: Special Theory of Relativity (PH2205) at IISER Kolkata.'
+- date: 'Dec 2025'
+  text: 'Talk at the Applied Quantum Physics division group meeting, Chalmers.'
+- date: 'Nov 2025'
+  text: 'Posters at the Symposium on Quantum Science and AI and at the Winter School on Light–Matter Interactions, Chalmers.'
+- date: 'Jun 2025'
+  text: 'Started my Master''s thesis at Chalmers University of Technology, Sweden.'

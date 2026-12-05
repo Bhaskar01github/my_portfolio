@@ -1,0 +1,34 @@
+# ============================================================
+#  Site settings — edit these, then commit. GitHub rebuilds
+#  the site automatically within a minute or two.
+# ============================================================
+
+title: Bhaskar Barman
+description: >-
+  Physicist working on quantum thermodynamics, open quantum systems and
+  quantum information. BS-MS IISER Kolkata; Master's thesis at Chalmers.
+author: Bhaskar Barman
+email: officialbhaskar147@gmail.com
+github: Bhaskar01github
+linkedin: bhaskar-barman-844915233
+
+# One line shown at the top of the home page. Update it every few weeks.
+now: "Applying for PhD positions, and writing a weekly summary of the book I'm reading outside physics."
+
+# If the repo is named "my_portfolio", keep this as is.
+# If you rename the repo to "bhaskar01github.github.io", change baseurl to ""
+url: "https://bhaskar01github.github.io"
+baseurl: "/my_portfolio"
+
+# ---- technical settings (no need to touch) ----
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /reading/:year/:month/:title/
+plugins:
+  - jekyll-feed
+feed:
+  path: reading/feed.xml
+exclude:
+  - README.md
+  - HOW-TO-UPDATE.md

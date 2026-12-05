@@ -1,0 +1,53 @@
+# Notes, reports and theses.
+# To attach a PDF: upload it to the folder  assets/notes/
+# and write its file name after "file:" (exactly, including .pdf).
+# Leave file empty ('') until the PDF is uploaded — then no button is shown.
+# You can also use "link:" for something hosted elsewhere (Google Drive, GitHub...).
+
+- title: 'Work extraction and charging of quantum batteries'
+  type: 'Master''s thesis'
+  where: 'Chalmers University of Technology & IISER Kolkata'
+  year: 2026
+  summary: 'Finite-time activation of a thermally charged oscillator through a measured two-level ancilla, with bounds on the net extractable energy.'
+  file: ''
+  link: ''
+
+- title: 'Entanglement transfer dynamics in a three-qubit spin chain'
+  type: 'Project report'
+  where: 'IISER Kolkata · Prof. Rangeet Bhattacharyya'
+  year: 2025
+  summary: 'QuTiP simulations of Bell-state entanglement spreading under XY and XXZ couplings, with dephasing and dissipation, quantified by concurrence.'
+  file: ''
+  link: 'https://drive.google.com/file/d/11dSYbJy4mtkbqLheHm6_JYg4U-3o6oSl/view?usp=sharing'
+
+- title: 'Prethermal states in driven-dissipative systems via FRQME'
+  type: 'Project report'
+  where: 'IISER Kolkata · Prof. Rangeet Bhattacharyya'
+  year: 2024
+  summary: 'Analytical reproduction of prethermal-state results using the fluctuation-regulated quantum master equation.'
+  file: ''
+  link: 'https://drive.google.com/file/d/1HvLXjyJC27saSx-X-aX2BUE7gRWPcOKY/view?usp=sharing'
+
+- title: 'Lindblad dynamics of a decaying two-level system'
+  type: 'Internship report'
+  where: 'IIT Jodhpur · Prof. Subhashis Banerjee'
+  year: 2024
+  summary: 'Derivation of the Lindblad master equation for a decaying qubit and Bloch-vector simulations in QuTiP (try the interactive version on this page).'
+  file: ''
+  link: ''
+
+- title: 'Hot electron relaxation in metals'
+  type: 'Summer project'
+  where: 'PRL Ahmedabad · Prof. Navinder Singh'
+  year: 2024
+  summary: 'Derivation of electron-to-phonon energy transfer rates for hot electrons in metals.'
+  file: ''
+  link: 'https://drive.google.com/file/d/1MG6rv40h7jMgmd8hQMZ8A9KJ66iiUtIc/view?usp=sharing'
+
+- title: 'Berry phase and Chern number'
+  type: 'Term paper'
+  where: 'Advanced Quantum Mechanics, IISER Kolkata · Prof. Sourin Das'
+  year: 2024
+  summary: 'Geometric phases and Chern number calculations, including the Fe8 molecular magnet.'
+  file: ''
+  link: 'https://drive.google.com/file/d/1o_Ph6BX1cip_6YazqakFYqbuALmwLoAz/view?usp=sharing'
