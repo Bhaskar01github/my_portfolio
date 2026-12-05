@@ -1,5 +1,5 @@
 # Bhaskar Barman: academic website
-
+#Guide for anyone who wants to use this as a template:)
 GitHub Pages builds this site automatically (it uses Jekyll, which GitHub runs for you).
 You never need to install anything. **Upload files to GitHub and the site updates in 1–2 minutes.**
 
